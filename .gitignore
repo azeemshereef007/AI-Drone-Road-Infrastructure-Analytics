@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pt
+*.MP4
+*.mp4
+.ipynb_checkpoints/
+annotated_output.mp4

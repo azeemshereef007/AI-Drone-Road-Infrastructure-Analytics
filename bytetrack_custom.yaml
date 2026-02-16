@@ -1,0 +1,24 @@
+tracker_type: bytetrack
+
+# -------------------------------
+# Detection confidence handling
+# -------------------------------
+track_high_thresh: 0.2      # Strong detections only #0.2
+track_low_thresh: 0.1       # Allow weak detections to keep IDs alive #0.1
+new_track_thresh: 0.5       # Prevent duplicate IDs #0.5
+
+# -------------------------------
+# Association / matching
+# -------------------------------
+match_thresh: 0.9            # Strict → fewer ID switches #0.9
+fuse_score: True             # Use detection confidence in matching
+
+# -------------------------------
+# Track lifetime (CRITICAL)
+# -------------------------------
+track_buffer: 200            # Keep IDs alive for long time (static objects) #200
+
+# -------------------------------
+# Video properties
+# -------------------------------
+frame_rate: 30               # Match your video FPS (adjust if needed)

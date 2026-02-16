@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['bus_stand', 'direction_board', 'lamp_post', 'plant', 'signboard', 'street_light', 'traffic_signal']
+
+roboflow:
+  workspace: insole
+  project: road-detection-cflup
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/insole/road-detection-cflup/dataset/3
